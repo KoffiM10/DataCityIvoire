@@ -1,0 +1,10 @@
+{
+  "description": "Showcasing Data City Ivoire's innovative tech solutions, this site enhances user experience with premium design and seamless navigation for organizations in Africa.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
